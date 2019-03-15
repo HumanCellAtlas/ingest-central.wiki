@@ -6,8 +6,7 @@ This guide is based on the procedures used to [track the missing bundles for the
 ## Overview
 
 * Verifying discrepancies between bundle manifest and error logs
-* Determining candidate bundles
-* Extracting candidate assaying processes
+* Retrieving candidate assaying processes
 * Compiling data
 
 ## Verifying Discrepancies
@@ -48,3 +47,22 @@ Notice in the query above that instead of directly invoking `mongo` on the `mong
 
 
 If the command above returns a non-null database object, it means one of processes matched a bundle manifest, which means it's been exported successfully. However, in the case of TM, there was none, and so the conclusion was that all processes that were reported to have failed exporting actually failed. The only other possibility is for 4 out of the 99,495 bundles that were successfully exported to be duplicates.
+
+## Retrieving Candidate Assaying Processes
+
+At the time of writing, bundle UUIDs are dynamically generated that even duplicate ones don't share the same UUIDs. There is also no straightforward approach to determine which of the processes in a bundle is the sequencing process. The only way to check if any 2 or more bundles are duplicates of each other is to check if they have the same list of processes (one of which will be the sequencing one). This can be done with a set of common shell scripting tools by formatting MongoDB query results in such a way that supports string manipulation. Once all the bundle manifests are represented as a concatenation of all the process UUIDs, it should be easy to see which ones appear more than once.
+
+```
+kubectl exec -it mongo-0 -- mongo admin --quiet --eval \
+'db.bundleManifest.find({envelopeUuid: "REPLACE_WITH_ENVELOPE_UUID"})\
+.forEach(function(manifest) { \
+  var keys = []; for (var key in manifest.fileProcessMap) keys.push(key); \
+  keys.sort(); print(keys)})' | \
+  sort | uniq -c | grep -vE '^[[:blank:]]*1 ' | \
+  awk -v RS='\r\n' '{split($2, result, ","); \
+  for (i in result) print result[i]}' > candidate_process_uuids.lst
+```
+
+In the command above, `-v RS='\r\n'` ensures that `awk` uses the same record separator (RS) sequence regardless of which platform it runs.
+
+`candidate_process_uuids.lst` should contain a list of process UUIDs for processes that could be the sequencing process for which a bundle was duplicated.
