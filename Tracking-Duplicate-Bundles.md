@@ -21,7 +21,7 @@ jq '.uuid.uuid' | sed 's/"//g"' > process_uuids.lst
 ```
 
 ---
-**Note**
+**Legacy UUID Subtype**
 
 Alternatively, the UUIDs could have been retrieved directly from the MongoDB database, and this was actually the original approach. However, at the time, UUIDs stored in the database use the legacy 0x03 `BinData` format that made it difficult--almost impossible--to retrieve the UUIDs in proper format. Bundle manifests are created using a different encoding for the UUIDs, and they don't directly link back to the metadata; they only record the string representations of the UUIDs.
 
@@ -37,5 +37,14 @@ kubectl exec -it mongo-0 -- bash -c "mongo admin --quiet --eval \
   \"fileProcessMap.${process_uuid}\": {\$exists: true}\
 })'"; done | grep -vE '^null.*$'
 ```
+
+---
+
+**Evaluating MongoDB Query with Local Shell Variables**
+
+Notice in the query above that instead of directly invoking `mongo` on the `mongo-0` pod, it is passed as command line argument to `bash`. This is made to be able to supply local shell variables to the MongoDB query.
+
+---
+
 
 If the command above returns a non-null database object, it means one of processes matched a bundle manifest, which means it's been exported successfully. However, in the case of TM, there was none, and so the conclusion was that all processes that were reported to have failed exporting actually failed. The only other possibility is for 4 out of the 99,495 bundles that were successfully exported to be duplicates.
