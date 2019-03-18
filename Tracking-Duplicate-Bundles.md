@@ -26,7 +26,7 @@ Alternatively, the UUIDs could have been retrieved directly from the MongoDB dat
 
 ---
 
-With a list of process UUIDs, the manifests can be checked for any bundles that contain any of the processes that were reported to have failed. *Note that this only works under the assumption that bundles can only contain exactly one sequencing process*. With MongoDB running the Kubernetes cluster as `mongo-0`, the check can be done like:
+With a list of process UUIDs, the manifests can be checked for any bundles that contain any of the processes that were reported to have failed. *Note that this only works under the assumption that bundles can only contain exactly one assaying process*. With MongoDB running the Kubernetes cluster as `mongo-0`, the check can be done like:
 
 ```
 for process_uuid in $(cat process_uuids.lst); do \
@@ -50,7 +50,7 @@ If the command above returns a non-null database object, it means one of process
 
 ## Retrieving Candidate Assaying Processes
 
-At the time of writing, bundle UUIDs are dynamically generated that even duplicate ones don't share the same UUIDs. There is also no straightforward approach to determine which of the processes in a bundle is the sequencing process. The only way to check if any 2 or more bundles are duplicates of each other is to check if they have the same list of processes (one of which will be the sequencing one). This can be done with a set of common shell scripting tools by formatting MongoDB query results in such a way that supports string manipulation. Once all the bundle manifests are represented as a concatenation of all the process UUIDs, it should be easy to see which ones appear more than once.
+At the time of writing, bundle UUIDs are dynamically generated that even duplicate ones don't share the same UUIDs. There is also no straightforward approach to determine which of the processes in a bundle is the assaying process. The only way to check if any 2 or more bundles are duplicates of each other is to check if they have the same list of processes (one of which will be the assaying one). This can be done with a set of common shell scripting tools by formatting MongoDB query results in such a way that supports string manipulation. Once all the bundle manifests are represented as a concatenation of all the process UUIDs, it should be easy to see which ones appear more than once.
 
 ```
 kubectl exec -it mongo-0 -- mongo admin --quiet --eval \
@@ -65,7 +65,7 @@ kubectl exec -it mongo-0 -- mongo admin --quiet --eval \
 
 In the command above, `-v RS='\r\n'` ensures that `awk` uses the same record separator (RS) sequence regardless of which platform it runs.
 
-`candidate_process_uuids.lst` should contain a list of process UUIDs for processes that could be the sequencing process for which a bundle was duplicated.
+`candidate_process_uuids.lst` should contain a list of process UUIDs for processes that could be the assaying process for which a bundle was duplicated.
 
 
 ## Determining Assaying Processes from Duplicated Bundles
