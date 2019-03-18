@@ -63,7 +63,7 @@ kubectl exec -it mongo-0 -- mongo admin --quiet --eval \
   for (i in result) print result[i]}' > candidate_process_uuids.lst
 ```
 
-In the command above, `-v RS='\r\n'` ensures that `awk` uses the same record separator (RS) sequence regardless of which platform it runs.
+In the command above, `-v RS='\r\n'` ensures that `awk` uses the same record separator (RS) sequence regardless of which platform it runs. Without this, the record separator may end up being something unexpected ([like the `^M` character](https://stackoverflow.com/a/13082137/404604)).
 
 `candidate_process_uuids.lst` should contain a list of process UUIDs for processes that could be the assaying process for which a bundle was duplicated.
 
