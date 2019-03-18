@@ -7,7 +7,7 @@ This guide is based on the procedures used to [track the missing bundles for the
 
 * Verifying discrepancies between bundle manifest and error logs
 * Retrieving candidate assaying processes
-* Compiling data
+* Determining assaying processes from duplicated bundles
 
 ## Verifying Discrepancies
 
@@ -66,3 +66,34 @@ kubectl exec -it mongo-0 -- mongo admin --quiet --eval \
 In the command above, `-v RS='\r\n'` ensures that `awk` uses the same record separator (RS) sequence regardless of which platform it runs.
 
 `candidate_process_uuids.lst` should contain a list of process UUIDs for processes that could be the sequencing process for which a bundle was duplicated.
+
+
+## Determining Assaying Processes from Duplicated Bundles
+
+For this procedure to work, a few assumptions are made. First, as previously mentioned, bundles contain exactly one assaying process. Another is that assaying process id's are tracked manually (i.e. process id's are specified in the spreadsheet). It is specially helpful if the manually assigned process ids are easily distinguishable from dynamically generated ones. For example, in the case of the TM dataset, manually assigned process id's start with `Process_` while the generated ones start with `process_id_`. With this in place, the final thing to do is get all candidate processes by their UUIDs and filter them based on the `process_id` field:
+
+```
+for uuid in $(cat duplicate_candidates.lst); do \
+curl -s https://api.ingest.data.humancellatlas.org/processes/search/findByUuid?uuid=$uuid | \
+jq '[.content.process_core.process_id, ._links.self.href, .uuid.uuid] | \
+"\(.[0]) \(.[1]) \(.[2])"'; done | grep -oE 'Process.*' |  sed 's/"//g' \
+> duplicate_bundle_processes.lst
+```
+
+As mentioned above, this filtering works because assaying processes for the TM dataset were assigned easily distinguishable id's (`Process.*`). This results in a list of space separated data pertaining to the assaying processes whose exporting resulted in duplicate bundles. Each row displays the process id, API url for the process resource, and the uuid. To display only the relevant, UUIDs from the results, the 3rd column can be printed with `awk '{print $3}'`.
+
+Once the list of process UUIDs is compiled, the final thing to do is to map them back to the duplicate bundles in order to determine which ones are duplicates of each other. The following command formats results similar to how YAML represents a mapping of lists, but it can be modified to display results differently:
+
+```
+for uuid in $(cat duplicate_bundle_processes.lst | awk '{print $3}'); do \
+echo "${uuid}:"; \
+kubectl exec -it mongo-0 -- mongo admin --quiet --eval \
+'db.bundleManifest.find({envelopeUuid:"REPLACE_WITH_ENVELOPE_UUID"})\
+.forEach(function(manifest) { \
+  var keys = []; \
+  for (var key in manifest.fileProcessMap) keys.push(key); \
+  keys.sort(); \
+  print(manifest.bundleUuid + " " +keys)})' | \
+grep $uuid | \
+awk '{printf "  - %s\n", $1}'; done
+```
