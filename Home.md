@@ -8,3 +8,4 @@ This wiki compiles guidelines and standard operating procedures (SOPs) for maint
 
 ## Processes
 * [[Tracking Duplicate Bundles]]
+* [Ingest release](https://docs.google.com/document/d/1Li-Y2fyrVLtmOG2DKuz26A4Nc_kOfwhtIxNBOmdSwlg/edit)
