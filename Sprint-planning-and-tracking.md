@@ -1,0 +1,20 @@
+This is a work in progress
+
+# Start of the sprint
+* Collectively decide which tickets should be in the sprint backlog for this sprint. As a rough guide, aim for a points total that matches the moving average in the planning spreadsheet.
+
+# During the sprint
+* When you start working on a ticket, assign yourself as the owner and move it to the In Progress column.
+* When a ticket is done, either move it to Done or Review/QA if it needs code review or checking by another dev team member.
+
+# Before the end of sprint
+* As the sprint end nears, look at all tickets in Review/QA and move them to Done wherever possible. The scrum master and the ticket owner are responsible for this. Actions include prioritizing code reviews or getting the person who created the ticket to confirm they are happy with the result.
+* Just before the end of the sprint, meet to decide which tickets will probably be required next sprint and do points estimates for these.
+
+# End of the sprint
+* Any tickets in Review/QA must be moved to done.
+* Count points done and tally in [the planning spreadsheet](https://docs.google.com/spreadsheets/d/1L5oRSWaKiPDWFgaHy-3r5IBpEOGZo0KZkdbaYgTpIAA/edit#gid=1661053301).
+* Move all done tickets to closed.
+
+# Notes
+* We do not use the Merged column.
