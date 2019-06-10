@@ -4,6 +4,7 @@
 # During the sprint
 * When you start working on a ticket, assign yourself as the owner and move it to the In Progress column.
 * When a ticket is done, either move it to Done or Review/QA if it needs code review or checking by another dev team member.
+* If you need to do work during a sprint that isn't on the board and it takes longer than about an hour, please add as a task with the label `emerged` and `t-shirt small` or `t-shirt large`. `t-shirt small` should be used for any task that takes less than half a day and `t-shirt large` for anything that takes longer.
 
 # Before the end of sprint
 * As the sprint end nears, look at all tickets in Review/QA and move them to Done wherever possible. The scrum master and the ticket owner are responsible for this. Actions include prioritizing code reviews or getting the person who created the ticket to confirm they are happy with the result.
