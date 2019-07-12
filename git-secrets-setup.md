@@ -1,5 +1,3 @@
-# Setting up Git Secrets
-
 Git secrets - Prevents you from committing secrets and credentials into git repositories
 
 ## 1. Install 
