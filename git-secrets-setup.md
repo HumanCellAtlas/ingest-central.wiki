@@ -2,8 +2,14 @@
 
 Git secrets - Prevents you from committing secrets and credentials into git repositories
 
-## 1. Install using homebrew
-`brew install git-secrets`
+## 1. Install 
+
+```
+git clone https://github.com/awslabs/git-secrets.git
+(cd git-secrets && sudo make install)
+```
+
+or using homebrew for mac: `brew install git-secrets`
  
 ## 2. Configure
 
@@ -146,4 +152,4 @@ Possible mitigations:
   * GitHub - https://github.com/awslabs/git-secrets
   * Guidelines from Greenbox - https://docs.google.com/document/d/1_7deaZd2XbjUetVJs8EsQg6JbW_MEX2iFgXpnR_PyYs/edit#
   * GCP Accounts - https://cloud.google.com/blog/products/gcp/help-keep-your-google-cloud-service-account-keys-safe
-
+  * Simpler steps in DCP wiki: https://allspark.dev.data.humancellatlas.org/dcp-ops/docs/wikis/Git%20Secrets
