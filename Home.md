@@ -7,7 +7,7 @@ This wiki compiles guidelines and standard operating procedures (SOPs) for maint
 * [Setting up Backup Procedure](https://github.com/HumanCellAtlas/ingest-kube-deployment/blob/master/backup/README.md)
 
 ## Processes
-* [Ingest release](https://docs.google.com/document/d/1Li-Y2fyrVLtmOG2DKuz26A4Nc_kOfwhtIxNBOmdSwlg/edit) , [SOP](https://github.com/HumanCellAtlas/ingest-central/wiki/SOP)
+* [Ingest release SOP](https://github.com/HumanCellAtlas/ingest-central/wiki/SOP)
 * [[Sprint planning and tracking]]
 * [[Tracking Duplicate Bundles]]
 
