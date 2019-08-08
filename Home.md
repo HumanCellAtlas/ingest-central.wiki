@@ -14,3 +14,7 @@ This wiki compiles guidelines and standard operating procedures (SOPs) for maint
 ## Tools
 * [A script to collect bundles for a particular submission](https://github.com/HumanCellAtlas/ingest-central/blob/master/scripts/submission-index/src/app.py)
 * [Setting up Git Secrets](https://github.com/HumanCellAtlas/ingest-central/wiki/git-secrets-setup)
+
+## Instructions
+These are user-level instructions. At some point they will be migrated into a readthedocs.
+* [[Updating metadata through spreadsheets]]
