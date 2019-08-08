@@ -1,5 +1,3 @@
-# Updating Metadata through Spreadsheets
-
 1) Select the submission on which the updates will be based. This can be achieved in either of the following ways:
    * The user has the readily available link to the submission (through the tracker, etc.)
    * Search using the projects UI (`/projects/list`)
