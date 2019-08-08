@@ -1,4 +1,4 @@
-Note that the mechanism below will only give you the spreadsheet for the original project. It will have a hidden column of UUIDs so ingest can detect updates to the original metadata entities. If you need to update a submission a second time, you will need to keep your own copy of the spreadsheet you submitted containing the last set of changes.
+Note that getting the spreadsheet via the mechanism below will only work for the very first update you do. For all subsequent updates you need to keep hold of the updated spreadsheet you submit and change that again. This is a temporary measure.
 
 1) Select the submission on which the updates will be based. This can be achieved in either of the following ways:
    * The user has the readily available link to the submission (through the tracker, etc.)
