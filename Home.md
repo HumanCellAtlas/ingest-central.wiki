@@ -4,6 +4,7 @@ This wiki compiles guidelines and standard operating procedures (SOPs) for maint
 
 ## Guides from Ingest Repositories
 * [Release Manager Runbook](https://allspark.dev.data.humancellatlas.org/dcp-ops/docs/wikis/Ingest-Runbook)
+* [Retrying Failed Bundles](https://github.com/HumanCellAtlas/ingest-central/wiki/Retry-Failed-Bundle-Exporting)
 * [Setting up Backup Procedure](https://github.com/HumanCellAtlas/ingest-kube-deployment/blob/master/backup/README.md)
 
 ## Processes
