@@ -1,4 +1,3 @@
-# How To Upload A New Submission For An Existing Project
 A project can be created by adding a Projects Tab in the metadata spreadsheet and uploading it in a submission. You can add more metadata in a project by uploading more submissions under an existing project.
 
 # Linking new metadata to existing metadata in the spreadsheet
