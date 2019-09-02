@@ -111,3 +111,7 @@ npm install
 ```
 npm install
 ```
+
+#### Ingest-Client
+Preferences | Project: ingest-client | Project Interpreter
+[[/images/image2.png]]
