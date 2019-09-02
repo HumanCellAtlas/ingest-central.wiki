@@ -101,7 +101,6 @@ export PATH="$PATH:/usr/local/Cellar/yarn/1.17.3/bin"
 ```
 npm install -g typescript@"<3.3.0"
 npm install -g node-sass@4.12.0
-npm install -g @angular/cli@"<8" @angular-devkit/build-angular@0.13.9 @angular/compiler-cli@"<8" @angular/compiler@"<8" @angular/core@"<8"
 ```
 7. Install Local Packages (ingest-ui/client):
 ```
