@@ -9,7 +9,7 @@ For the "Specimen from organism" worksheet, to link the specimen to a donor, the
  - `donor_organism.biomaterial_core.biomaterial_id` : This should contain the id of the donor organism entity in the same spreadsheet
  - `donor_organism.uuid` : This should contain the uuid of the donor organism which was previously submitted
 
-specimen_from_organism.biomaterial_core.biomaterial_id | specimen_from_organism.biomaterial_core.biomaterial_name | donor_organism.biomaterial_core.biomaterial_id | collection_protocol.protocol_core.protocol_id
+specimen_from_organism.biomaterial_core.biomaterial_id | specimen_from_organism.biomaterial_core.biomaterial_name | donor_organism.uuid | collection_protocol.uuid
 --- | --- | --- | ---
 specimen_ID_1 | This is a dummy specimen | fb2494d7-34cd-4269-a946-1463f0b9c3af | d6b756fe-fb40-466c-b1c0-c6e20fbd8b20
 
