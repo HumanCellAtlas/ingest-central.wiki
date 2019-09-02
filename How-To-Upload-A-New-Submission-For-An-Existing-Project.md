@@ -22,12 +22,16 @@ You can manually inspect the uuid's in the submission details page.
 * Find the project in the Ingest UI
 https://ui.ingest.staging.data.humancellatlas.org/projects/list. In the search box, type in the keywords (that can match the project title or description) to search the project.
 
+[[https://github.com/HumanCellAtlas/ingest-central/blob/master/wiki/img/project-list-search.png]]
+
+* Click the project uuid link in the project list page to go to the projects details view. 
+You should be able to see the submissions under that project.
+
 * If you know the uuid, you can just use it in the url (e.g. https://ui.ingest.integration.data.humancellatlas.org/projects/detail?uuid=1b3f2f8d-c8aa-4c7e-8c7b-03d19b8494e5)
 
-* Click the button "Create Submission" in the row of the project in the project list page or inside the project details page. You will be redirected to the page where you can upload your new spreadsheet to create a new submission. That new submission will be link to the same project.
+*  To add more submissions to that project, click "Create Submission". (You could also click the "Create Submission" button in the row of the project in the project list page). You will be redirected to the page where you can upload your new spreadsheet to create a new submission. That new submission will be link to that same project. Go back to the project details page and you should be able to see the new submission is added to the list of submissions under that project.
 
-* When you go to the projects details view by clicking the project uuid link in the project list page,
-you should be able to see the submissions under that project.
+[[https://github.com/HumanCellAtlas/ingest-central/blob/master/wiki/img/project-details.png]]
 
 # Reporting Bugs, Enhancements
 We're looking into improving this process in the future, so please don't hesitate to file enhancements or report any bugs in `ingest-central` repository. 
