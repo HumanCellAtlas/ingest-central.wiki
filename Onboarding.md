@@ -122,7 +122,7 @@ Preferences | Project: ingest-client | Project Interpreter
 2. Setup our Infrastructure-as-Code tools following the readme in [ingest-kube-deployment](https://github.com/HumanCellAtlas/ingest-kube-deployment)
 3. If necessary, read up on [Docker](https://www.docker.com/resources/what-container) and containerisation, [get familiar with Kubernetes basics](https://github.com/HumanCellAtlas/ingest-kube-deployment), and [Helm for application management in Kubernetes](https://github.com/helm/helm).
 
-### Some main docs
+## Some main docs
 In Ingestion Service/Dev folder
 * [Ingest Dev Master Document](https://docs.google.com/document/d/1sMxKPh1d_RwTwCSSX-8PzcBeQWeynwcUrXKUOyIV3xc/edit)
 * [HCA Ingest Service Specification and Overall Design](https://docs.google.com/document/d/13NJdMDq6E8FDyrPebBDD4TEqmI8OXeNkp9ZquqoEhto/edit)
@@ -130,7 +130,7 @@ In Ingestion Service/Dev folder
 * [HCA/ingest-client wiki](https://github.com/HumanCellAtlas/ingest-central/wiki)
 * [DCP-wide Engineering Onboarding](https://github.com/HumanCellAtlas/wiki/wiki/Engineering-Onboarding) (should be one of the first docs a dev reads on joining!)
 
-### Bookmarks
+## Bookmarks
 * [HCA Data Ingest - Dev](https://ui.ingest.dev.data.humancellatlas.org/)
 * [The HAL Browser (for Spring Data REST) - Dev](https://api.ingest.dev.data.humancellatlas.org/browser/index.html#/)
 * [HCA Metadata Schemas](https://schema.humancellatlas.org/~)
