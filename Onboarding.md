@@ -74,4 +74,4 @@ Will return something like:
 Installed Python-3.7.4 to /Users/astaffer/.pyenv/versions/3.7.4
 ```
 Preferences | Project: ingest-broker | Project Interpreter
-[[images/image.png]]
+[[https://github.com/HumanCellAtlas/ingest-central.wiki/blob/master/images/image1.png]]
