@@ -20,3 +20,4 @@ This wiki compiles guidelines and standard operating procedures (SOPs) for maint
 These are user-level instructions. At some point they will be migrated into a readthedocs.
 * [[Updating metadata through spreadsheets]]
 * [[How To Upload A New Submission For An Existing Project]]
+* [Onboarding](https://github.com/HumanCellAtlas/ingest-central/wiki/Onboarding)
