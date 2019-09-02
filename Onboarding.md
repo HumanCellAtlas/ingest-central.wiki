@@ -75,3 +75,39 @@ Installed Python-3.7.4 to /Users/astaffer/.pyenv/versions/3.7.4
 ```
 Preferences | Project: ingest-broker | Project Interpreter
 [[/images/image1.png]]
+
+### Ingest-UI
+1. Install NVM
+```
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
+```
+2. Add to ~/.bash_profile, Restart Terminal
+```
+source ~/.bashrc
+```
+3. Install Node
+```
+nvm install node
+```
+4. Install Yarn
+```
+brew install yarn
+```
+5. Add to ~/.bashrc, Restart Terminal
+```
+export PATH="$PATH:/usr/local/Cellar/yarn/1.17.3/bin"
+```
+6. Install global dependencies (ingest-ui/client):
+```
+npm install -g typescript@"<3.3.0"
+npm install -g node-sass@4.12.0
+npm install -g @angular/cli@"<8" @angular-devkit/build-angular@0.13.9 @angular/compiler-cli@"<8" @angular/compiler@"<8" @angular/core@"<8"
+```
+7. Install Local Packages (ingest-ui/client):
+```
+npm install
+```
+8. Install Local Packages (ingest-ui):
+```
+npm install
+```
