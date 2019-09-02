@@ -55,3 +55,22 @@ docker-compose up mongo, rabbitmq
     2. Run tests using: **IntelliJ IDEA**
 3. [IntelliJ Configs](https://drive.google.com/open?id=10QiieJLj3WXylSIx6MOVyHTbnjB-lmpE)
     1. SCHEMA_BASE_URI=https://schema.humancellatlas.org/
+
+### Ingest-Broker (PyCharm)
+#### Run in Docker
+```
+docker build -t humancellatlas/ingest-broker .
+docker-compose up
+```
+#### Run Locally
+Install Python 3.6 or higher
+```
+brew install pyenv
+pyenv install --list
+pyenv install 3.7.4 
+```
+Will return something like:
+```
+Installed Python-3.7.4 to /Users/astaffer/.pyenv/versions/3.7.4
+```
+Preferences | Project: ingest-broker | Project Interpreter
