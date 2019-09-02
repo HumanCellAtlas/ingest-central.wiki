@@ -41,3 +41,17 @@ brew install docker-machine-driver-hyperkit
 sudo chown root:wheel /usr/local/opt/docker-machine-driver-hyperkit/bin/docker-machine-driver-hyperkit
 sudo chmod u+s /usr/local/opt/docker-machine-driver-hyperkit/bin/docker-machine-driver-hyperkit
 ```
+
+## Repositories
+### Ingest-Core (InteliJ)
+#### Run Dependencies in Docker
+```
+docker-compose up mongo, rabbitmq
+```
+#### Run Locally
+1. Add [Plugin](https://plugins.jetbrains.com/plugin/6317-lombok/) for [Project Lombok](https://projectlombok.org) 
+2. Edit Preferences: Preferences | Build, Execution, Deployment | Build Tools | Gradle
+    1. Build and run using: **Gradle**
+    2. Run tests using: **IntelliJ IDEA**
+3. [IntelliJ Configs](https://drive.google.com/open?id=10QiieJLj3WXylSIx6MOVyHTbnjB-lmpE)
+    1. SCHEMA_BASE_URI=https://schema.humancellatlas.org/
