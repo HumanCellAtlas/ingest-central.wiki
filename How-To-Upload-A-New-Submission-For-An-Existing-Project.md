@@ -20,12 +20,13 @@ You can manually inspect the uuid's in the submission details page.
 
 # Uploading a new submission to be linked to the project
 * Find the project in the Ingest UI
-https://ui.ingest.staging.data.humancellatlas.org/projects/list
-If you know the uuid, you can just use it in the url (e.g. https://ui.ingest.integration.data.humancellatlas.org/projects/detail?uuid=1b3f2f8d-c8aa-4c7e-8c7b-03d19b8494e5)
+https://ui.ingest.staging.data.humancellatlas.org/projects/list. In the search box, type in the keywords (that can match the project title or description) to search the project.
 
-* You can click the button "Create Submission" in the row of the project in the project list page or inside the project details page to link to your new submission.
-* You will be redirected to the page where you can upload your new spreadsheet
-* When you go to the projects view by clicking the project uuid link in the project list page,
+* If you know the uuid, you can just use it in the url (e.g. https://ui.ingest.integration.data.humancellatlas.org/projects/detail?uuid=1b3f2f8d-c8aa-4c7e-8c7b-03d19b8494e5)
+
+* Click the button "Create Submission" in the row of the project in the project list page or inside the project details page. You will be redirected to the page where you can upload your new spreadsheet to create a new submission. That new submission will be link to the same project.
+
+* When you go to the projects details view by clicking the project uuid link in the project list page,
 you should be able to see the submissions under that project.
 
 # Reporting Bugs, Enhancements
