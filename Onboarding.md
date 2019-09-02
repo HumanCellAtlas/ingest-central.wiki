@@ -71,7 +71,7 @@ pyenv install 3.7.4
 ```
 Will return something like:
 ```
-Installed Python-3.7.4 to /Users/astaffer/.pyenv/versions/3.7.4
+Installed Python-3.7.4 to /Users/<username>/.pyenv/versions/3.7.4
 ```
 Preferences | Project: ingest-broker | Project Interpreter
 [[/images/image1.png]]
