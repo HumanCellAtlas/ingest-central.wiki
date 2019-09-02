@@ -25,3 +25,6 @@ https://ui.ingest.staging.data.humancellatlas.org/projects/list
 * You will be redirected to the page where you can upload your new spreadsheet
 * When you go to the projects view by clicking the project uuid link in the project list page,
 you should be able to see the submissions under that project.
+
+# Reporting Bugs, Enhancements
+We're looking into improving this process in the future, so please don't hesitate to file enhancements or report any bugs in `ingest-central` repository. 
