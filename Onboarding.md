@@ -16,3 +16,28 @@
 * [Confluence](https://www.ebi.ac.uk/seqdb/confluence/display/HCA/Human+Cell+Atlas+Home)
 * [Zenhub](https://app.zenhub.com/workspaces/dcp-5ac7bcf9465cb172b77760d9/)
 * Google Apps (Google Drive [Shared HCA folder](https://drive.google.com/drive/folders/0B-_4IWxXwazQaEh1SnhOOHV4S0k) & Calendar) - use EBI Single sign-on
+
+# Licenses
+## JetBrains Licenses
+* IntelliJ IDEA Ultimate
+* PyCharm Professional
+* WebStorm
+
+1. Create a JetBrains Account using @ebi.ac.uk address
+2. Email: [itsupport@ebi.ac.uk](mailto:itsupport@ebi.ac.uk)
+3. Ask for to be included in the “JetBrains All Products Pack”
+
+_Other software uses free/community licensing._
+
+# Software
+_Caveat: All practical descriptions for Mac/Linux._
+1. [Homebrew](https://brew.sh/)
+2. git and git-secrets
+3. [Docker Desktop](https://www.docker.com/products/docker-desktop)
+4. Kubernetes:
+```
+brew install kubernetes-cli
+brew install docker-machine-driver-hyperkit
+sudo chown root:wheel /usr/local/opt/docker-machine-driver-hyperkit/bin/docker-machine-driver-hyperkit
+sudo chmod u+s /usr/local/opt/docker-machine-driver-hyperkit/bin/docker-machine-driver-hyperkit
+```
