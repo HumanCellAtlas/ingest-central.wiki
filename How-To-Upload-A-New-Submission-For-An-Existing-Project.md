@@ -3,8 +3,20 @@ A project can be created by adding a Projects Tab in the metadata spreadsheet an
 # Linking new metadata to existing metadata in the spreadsheet
 You need to have a new spreadsheet which would contain the new metadata. These new metadata can be linked to existing metadata by specifying the UUID in the linking column field in the spreadsheet.
 
+Example:
+
+For the "Specimen from organism" worksheet, to link the specimen to a donor, the linking column field in the spreadsheet could either be:
+ - `donor_organism.biomaterial_core.biomaterial_id` : This should contain the id of the donor organism entity in the same spreadsheet
+ - `donor_organism.uuid` : This should contain the uuid of the donor organism which was previously submitted
+
+specimen_from_organism.biomaterial_core.biomaterial_id | specimen_from_organism.biomaterial_core.biomaterial_name | donor_organism.biomaterial_core.biomaterial_id | collection_protocol.protocol_core.protocol_id
+--- | --- | --- | ---
+specimen_ID_1 | This is a dummy specimen | fb2494d7-34cd-4269-a946-1463f0b9c3af | d6b756fe-fb40-466c-b1c0-c6e20fbd8b20
+
+Please see (TODO ask wrangler for a link to the guide, insert link to the guide ) for more information on how to fill out the spreadsheet.
+
 # Finding the UUIDs of existing metadata in Ingest
-You can manually inspect the uuids in the submission details page.
+You can manually inspect the uuid's in the submission details page.
 
 # Uploading a new submission to be linked to the project
 * Find the project in the Ingest UI 
