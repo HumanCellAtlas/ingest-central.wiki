@@ -1,5 +1,3 @@
-# Ingest SOP's
-
 ## Ingest release process 
 [Release process using tagged builds](https://github.com/rdgoite/hca-developer-tools#release-process-using-tagged-builds)
 
