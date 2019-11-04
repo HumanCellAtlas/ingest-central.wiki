@@ -11,6 +11,7 @@ This wiki compiles guidelines and standard operating procedures (SOPs) for maint
 * [[Ingest dev team roles]]
 * [Onboarding](https://github.com/HumanCellAtlas/ingest-central/wiki/Onboarding)
 * [[Ingest release SOP]]
+* [Ingest Kubernetes deployment instructions](https://github.com/HumanCellAtlas/ingest-kube-deployment/blob/master/README.md)
 * [[Sprint planning and tracking]]
 * [[Tracking Duplicate Bundles]]
 
