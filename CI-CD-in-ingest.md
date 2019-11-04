@@ -15,7 +15,7 @@ This is a document for summarizing Ingest's current continuous integration/deplo
 
 Deployment is currently **not** continuous - a change in code is not automatically deployed to dev or any other environment. 
 
-However, we can [deploy components by running a Gitlab pipeline](https://docs.google.com/document/d/1Cuaw5DBD1VPqySUv7HqL-zCkM-sklUDzpb67XnmIgd4/edit#heading=h.nrf4ftc4j6su).
+However, we can [manually trigger deployment by running a Gitlab pipeline](https://docs.google.com/document/d/1Cuaw5DBD1VPqySUv7HqL-zCkM-sklUDzpb67XnmIgd4/edit#heading=h.nrf4ftc4j6su).
 
 # References
 * [Ingest Service Deployment Via Gitlab](https://docs.google.com/document/d/1Cuaw5DBD1VPqySUv7HqL-zCkM-sklUDzpb67XnmIgd4/edit#heading=h.nrf4ftc4j6su) - More information on deploying components through Gitlab.
