@@ -34,8 +34,9 @@ production
 
 
 ## Releasing to staging and production
-All changes in integration will soon be promoted to staging -> production in line with the DCP release 
+1. All changes in integration will soon be promoted to staging -> production in line with the DCP release 
 [SOP: Releasing New Versions of DCP software](https://allspark.dev.data.humancellatlas.org/dcp-ops/docs/wikis/SOP:%20Releasing%20new%20Versions%20of%20DCP%20Software)
+2. After promotion move promoted feature/fix tickets to the appropriate [environment Zenhub pipeline](https://app.zenhub.com/workspaces/ingest-dev-5cfe1cb26482e537cf35e8d1).
 
 
 ## Releasing hotfixes
@@ -44,7 +45,8 @@ All changes in integration will soon be promoted to staging -> production in lin
 3. Tag the commit. Deploy to staging. All tests must passed (DCP tests in staging, ingest tests, unit tests)
 5. Make a hotfix release note in DCP Release Notes directory
 6. Inform DCP Release manager(currently Rhian) 
-7. Deploy to prod. Make sure all tests
+7. Deploy to prod. Make sure all tests pass.
+2. After deployment move promoted feature/fix tickets to the appropriate [environment Zenhub pipeline](https://app.zenhub.com/workspaces/ingest-dev-5cfe1cb26482e537cf35e8d1).
 
 
 ## Links
