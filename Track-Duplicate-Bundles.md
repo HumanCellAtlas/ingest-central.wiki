@@ -1,5 +1,4 @@
-# Tracking Duplicate Bundles
-
+# Track Duplicate Bundles
 
 This guide is based on the procedures used to [track the missing bundles for the Tabula Muris (TM) dataset in production](https://github.com/HumanCellAtlas/ingest-central/issues/343). Other datasets might have slightly different structures, some of the points here might not apply. However, the hope is that the general guidelines remain useful.
 
