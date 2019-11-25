@@ -2,17 +2,22 @@
 
 This wiki compiles guidelines and standard operating procedures (SOPs) for maintaining and operating the DCP Ingest platform. SOPs that are in other documentation (e.g. Google Docs) will be migrated here over time. Links to the Google docs are in [the Google master document](https://docs.google.com/document/d/1sMxKPh1d_RwTwCSSX-8PzcBeQWeynwcUrXKUOyIV3xc/edit?pli=1#heading=h.gtjks9d07wll).
 
-## Processes
+## Organization
 * [[Ingest dev team roles]]
 * [Onboarding](https://github.com/HumanCellAtlas/ingest-central/wiki/Onboarding)
+* [[Sprint planning and tracking]]
+
+## SOPs
+### General
 * [[Ingest release SOP]]
 * [Ingest Development, Testing, Release and Operations SOP](https://docs.google.com/document/d/1kZURj3Upb6w5ijfI8fwGozHGfO7IJN6CxfkoC0ZFEaQ) - An older document that may still contain some useful info. Needs to be fully migrated to this wiki.
 * [Release Manager Runbook](https://allspark.dev.data.humancellatlas.org/dcp-ops/docs/wikis/Ingest-Runbook)
 * [Ingest Kubernetes deployment instructions](https://github.com/HumanCellAtlas/ingest-kube-deployment/blob/master/README.md)
 * [Backup](https://github.com/HumanCellAtlas/ingest-kube-deployment/blob/master/backup/README.md)
+
+### Bundles
 * [[Tracking Duplicate Bundles]]
 * [Retrying Failed Bundles](https://github.com/HumanCellAtlas/ingest-central/wiki/Retry-Failed-Bundle-Exporting)
-* [[Sprint planning and tracking]]
 
 ## Tools
 * [A script to collect bundles for a particular submission](https://github.com/HumanCellAtlas/ingest-central/blob/master/scripts/submission-index/src/app.py)
