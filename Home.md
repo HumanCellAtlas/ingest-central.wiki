@@ -16,7 +16,7 @@ This wiki compiles guidelines and standard operating procedures (SOPs) for maint
 * [Backup](https://github.com/HumanCellAtlas/ingest-kube-deployment/blob/master/backup/README.md)
 
 ### Bundles
-* [[Tracking Duplicate Bundles]]
+* [[Track Duplicate Bundles]]
 * [Retry Failed Bundles](https://github.com/HumanCellAtlas/ingest-central/wiki/Retry-Failed-Bundle-Exporting)
 * [Collect bundles for a particular submission](https://github.com/HumanCellAtlas/ingest-central/blob/master/scripts/submission-index/src/app.py)
 
