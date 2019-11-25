@@ -17,10 +17,8 @@ This wiki compiles guidelines and standard operating procedures (SOPs) for maint
 
 ### Bundles
 * [[Tracking Duplicate Bundles]]
-* [Retrying Failed Bundles](https://github.com/HumanCellAtlas/ingest-central/wiki/Retry-Failed-Bundle-Exporting)
-
-## Tools
-* [A script to collect bundles for a particular submission](https://github.com/HumanCellAtlas/ingest-central/blob/master/scripts/submission-index/src/app.py)
+* [Retry Failed Bundles](https://github.com/HumanCellAtlas/ingest-central/wiki/Retry-Failed-Bundle-Exporting)
+* [Collect bundles for a particular submission](https://github.com/HumanCellAtlas/ingest-central/blob/master/scripts/submission-index/src/app.py)
 
 ## Guides
 * [[CI/CD in ingest]]
