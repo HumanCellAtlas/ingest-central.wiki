@@ -22,10 +22,11 @@ production
 ## Releasing to dev and integration
 1. Create feature branch based from master
 2. Create a PR. Indicate the ZenHub ticket.
-3. Merge to master (TBD - To be discussed)
-   * Requires tests passing (unit, ingest integration tests) - deploy image of commit in dev 
-   * Requires 1-2 reviewers approval
-   * Code coverage should not go down
+3. Merge to master
+   * Requires tests passing (unit, ingest integration tests)
+     * Deploy image of feature branch in dev to run ingest integration tests
+   * Requires a reviewer's approval.
+   * Code coverage should not go down (TBD)
 4. After merge. Tag that commit. You could use the `git release` tool [here](https://github.com/rdgoite/hca-developer-tools/blob/master/gitconfig) (need to add to your .gitconfig). Quay.IO will automatically build images for tagged commits.
 5. Redeploy image to dev and integration. See ingest-kube-deployments repo for instructions on [How to Deploy](https://github.com/HumanCellAtlas/ingest-kube-deployment#deploy-and-upgrade-ingest-applications)
 6. Make sure all tests are passing (unit, ingest integration tests, DCP wide integration tests).
