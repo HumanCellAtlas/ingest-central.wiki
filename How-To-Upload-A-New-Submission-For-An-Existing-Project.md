@@ -1,11 +1,32 @@
-_These instructions are in draft and for code that is not yet complete_
+You can add data and metadata to an existing project by making further submissions to it. Let's start off with the situation where you want to add a new experiment that doesn't reference any existing entities in the project. That is, it will add everything from a new donor down to the FASTQ files. You can also add metadata that references existing entities such as donor that was added in a previous submission. For more information on this, see the section that follows the steps below.
 
-You can add metadata to an existing project by making further submissions to it. 
+# Steps 
+1. In the [Ingest submission UI](http://ui.ingest.staging.data.humancellatlas.org/login) navigate to the project to which you want to add meta/data. If necessary you can find this using keyword search.
 
-You can also link the new metadata in your new submission to previously submitted entities in Ingest. For example, you're adding new biomaterials that you want to be linked to a previously submitted donor metadata.
+[[https://github.com/HumanCellAtlas/ingest-central/blob/master/wiki/img/project-list-search.png]]
 
-# Linking new metadata to existing metadata in the spreadsheet
-You need to have a new spreadsheet which would contain the new metadata. These new metadata can be linked to existing metadata by specifying the UUID in the linking column field in the spreadsheet.
+* If you know the uuid of the project, you can also navigate to it by putting it in the URL (e.g. `https://ui.ingest.integration.data.humancellatlas.org/projects/detail?uuid=1b3f2f8d-c8aa-4c7e-8c7b-03d19b8494e5`).
+
+2. On the project details page there will be a create submission button as shown below. Click this to start the submission.
+
+[[https://github.com/HumanCellAtlas/ingest-central/blob/master/wiki/img/project-details.png]]
+
+3. Prepare a spreadsheet with the metadata you want to add. This MUST NOT contain any of the project tabs.
+
+4. Upload the spreadsheet using the Create option (not Update).
+
+5. If the metadata is validated successfully, [upload the data using the HCA CLI tool as usual](https://github.com/HumanCellAtlas/ingest-central/wiki/Making-a-new-submission-via-a-spreadsheet).
+
+6. Once the data is validated click the Submit button on the submit tab as usual.
+
+7. When the submission enters the Completed state then the new data has been added to the project. On the project details page you should be able to see that the new submission has been added to the submissions list.
+
+There can only be one uncompleted submission for a project at a time. If you make a mistake in a submission (e.g. metadata is not valid) then you must first delete the invalid submission before starting a new one with corrected metadata. If another wrangler has an open submission on the project then that submission must be completed or deleted before you can start yours.
+
+To delete a submission, find it in the submissions page and click the delete icon.
+
+# Linking new metadata to existing metadata
+In the spreadsheet, the new metadata are linked to existing metadata by specifying the UUID of an existing metadata entity in the linking column field in the spreadsheet.
 
 Example:
 
@@ -17,25 +38,7 @@ specimen_from_organism.biomaterial_core.biomaterial_id | specimen_from_organism.
 --- | --- | --- | ---
 specimen_ID_1 | This is a dummy specimen | fb2494d7-34cd-4269-a946-1463f0b9c3af | d6b756fe-fb40-466c-b1c0-c6e20fbd8b20
 
-Please see (TODO ask wrangler for a link to the guide, insert link to the guide ) for more information on how to fill out the spreadsheet.
+Please see (TODO ask wrangler for a link to the guide, insert link to the guide) for more information on how to fill out the spreadsheet.
 
-# Finding the UUIDs of existing metadata in Ingest
-You can manually inspect the uuid's in the submission details page.
+One way to find these UUIDs is to look in the Ingest submission UI for the metadata tab of the submission which added it.
 
-# Uploading a new submission to be linked to the project
-* Find the project in the Ingest UI
-https://ui.ingest.staging.data.humancellatlas.org/projects/list. In the search box, type in the keywords (that can match the project title or description) to search the project.
-
-[[https://github.com/HumanCellAtlas/ingest-central/blob/master/wiki/img/project-list-search.png]]
-
-* Click the project uuid link in the project list page to go to the projects details view. 
-You should be able to see the submissions under that project.
-
-* If you know the uuid, you can just use it in the url (e.g. https://ui.ingest.integration.data.humancellatlas.org/projects/detail?uuid=1b3f2f8d-c8aa-4c7e-8c7b-03d19b8494e5)
-
-*  To add more submissions to that project, click "Create Submission". (You could also click the "Create Submission" button in the row of the project in the project list page). You will be redirected to the page where you can upload your new spreadsheet to create a new submission. That new submission will be link to that same project. Go back to the project details page and you should be able to see the new submission is added to the list of submissions under that project.
-
-[[https://github.com/HumanCellAtlas/ingest-central/blob/master/wiki/img/project-details.png]]
-
-# Reporting Bugs, Enhancements
-We're looking into improving this process in the future, so please don't hesitate to file enhancements or report any bugs in `ingest-central` repository. 
