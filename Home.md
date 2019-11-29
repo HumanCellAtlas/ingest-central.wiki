@@ -26,6 +26,7 @@ This wiki compiles guidelines and standard operating procedures (SOPs) for maint
 
 ## Instructions
 These are user-level instructions. At some point they will be migrated into a readthedocs.
+* [[Making a new submission via a spreadsheet]]
 * [[Updating metadata through spreadsheets]]
 * [[How To Upload A New Submission For An Existing Project]]
 * [[Data Contributors Spreadsheet Quick Guide]]
