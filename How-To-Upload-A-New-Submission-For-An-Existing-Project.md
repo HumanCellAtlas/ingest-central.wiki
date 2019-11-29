@@ -1,4 +1,8 @@
-A project can be created by adding a Projects Tab in the metadata spreadsheet and uploading it in a submission. You can add more metadata and data in a project by uploading more submissions to it. You can also link the new metadata in your new submission to previously submitted entities in Ingest. For example, you're adding new biomaterials that you want to be linked to a previously submitted donor metadata.
+_These instructions are in draft and for code that is not yet complete_
+
+You can add metadata to an existing project by making further submissions to it. 
+
+You can also link the new metadata in your new submission to previously submitted entities in Ingest. For example, you're adding new biomaterials that you want to be linked to a previously submitted donor metadata.
 
 # Linking new metadata to existing metadata in the spreadsheet
 You need to have a new spreadsheet which would contain the new metadata. These new metadata can be linked to existing metadata by specifying the UUID in the linking column field in the spreadsheet.
