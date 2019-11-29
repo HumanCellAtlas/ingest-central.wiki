@@ -25,7 +25,7 @@ Upload area 17df2fab-f4fe-42ea-ba3c-236cb5e5fd76 selected.
 In future you may refer to this upload area using the alias "1"
 ```
 
-8. Upload your files with the command `hca files <path>+`. You will get a response something like:
+8. Upload your files with the command `hca upload files <path>+`. You will get a response something like:
 
 ```
 $ hca upload files SRR3562314_*
