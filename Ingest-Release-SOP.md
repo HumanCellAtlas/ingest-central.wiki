@@ -47,7 +47,11 @@ production
 5. Make a hotfix release note in DCP Release Notes directory
 6. Inform DCP Release manager(currently Rhian) 
 7. Deploy to prod. Make sure all tests pass.
-2. After deployment move promoted feature/fix tickets to the appropriate [environment Zenhub pipeline](https://app.zenhub.com/workspaces/ingest-dev-5cfe1cb26482e537cf35e8d1).
+2. After deployment move promoted feature/fix tickets to the appropriate [environment Zenhub pipeline](https://app.zenhub.com/workspaces/ingest-dev-5cfe1cb26482e537cf35e8d1)
+
+
+## Releasing other code changes
+All other changes that aren't directly executable DCP code or tests also need to be in a PR and reviewed before merging to master. This includes changes to infrastructure code (e.g. database backup jobs) and integration test code.
 
 
 ## Links
