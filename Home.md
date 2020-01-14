@@ -13,7 +13,7 @@ This wiki compiles guidelines and standard operating procedures (SOPs) for maint
 * [Ingest Development, Testing, Release and Operations SOP](https://docs.google.com/document/d/1kZURj3Upb6w5ijfI8fwGozHGfO7IJN6CxfkoC0ZFEaQ) - An older document that may still contain some useful info. Needs to be fully migrated to this wiki.
 * [Release Manager Runbook](https://allspark.dev.data.humancellatlas.org/dcp-ops/docs/wikis/Ingest-Runbook)
 * [Ingest Kubernetes deployment instructions](https://github.com/HumanCellAtlas/ingest-kube-deployment/blob/master/README.md)
-* [Backup](https://github.com/HumanCellAtlas/ingest-kube-deployment/blob/master/backup/README.md)
+* [Backup](https://github.com/HumanCellAtlas/ingest-kube-deployment/blob/master/infra/helm-charts/mongo/charts/ingestbackup/README.md)
 
 ### Bundles
 * [[Track Duplicate Bundles]]
