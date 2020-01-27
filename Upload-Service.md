@@ -1,0 +1,46 @@
+# Upload Service
+
+## Development Notes
+
+### Configuring Environment for Existing Deployment
+
+Setting up local environment requires exactly the following versions of the following tools:
+
+* Terraform v0.11.13
+
+  To easily facilitate switching between versions of Terraform, consider installing tools like [`tfswtich`](https://warrensbox.github.io/terraform-switcher/).
+
+* Python 3.6
+
+  For switching Python environments, use tools like `pyenv`, `virtualenv`, etc. or combinations of such.
+
+
+#### Setting Up the `dev` Environment
+
+1. Clone or add remote reference to the
+[Upload Service repository](git@github.com:ebi-ait/upload-service.git).
+1. Install required Python modules.
+
+  ```
+  pip install -r requirements.txt
+  pip install -r requirements-dev.txt
+  ```
+
+1. Apply environment config:
+
+  ```
+  source config/environment.
+  ```
+
+1. Go to `terraform/envs/dev`.
+1. Retrieve previously defined Terraform variables:
+
+  ```
+  make retrieve-vars.
+  ```
+
+1. Finally, initialise local Terraform installation:
+
+  ```
+  make init.
+  ```
