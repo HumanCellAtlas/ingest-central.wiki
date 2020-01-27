@@ -19,27 +19,27 @@ Setting up local environment requires exactly the following versions of the foll
 
 1. Clone or add remote reference to the
 [Upload Service repository](git@github.com:ebi-ait/upload-service.git).
-1. Install required Python modules.
+2. Install required Python modules.
 
   ```
   pip install -r requirements.txt
   pip install -r requirements-dev.txt
   ```
 
-1. Apply environment config:
+3. Apply environment config:
 
   ```
   source config/environment.
   ```
 
-1. Go to `terraform/envs/dev`.
-1. Retrieve previously defined Terraform variables:
+4. Go to `terraform/envs/dev`.
+5. Retrieve previously defined Terraform variables:
 
   ```
   make retrieve-vars.
   ```
 
-1. Finally, initialise local Terraform installation:
+6. Finally, initialise local Terraform installation:
 
   ```
   make init.
