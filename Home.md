@@ -14,6 +14,7 @@ This wiki compiles guidelines and standard operating procedures (SOPs) for maint
 * [Release Manager Runbook](https://allspark.dev.data.humancellatlas.org/dcp-ops/docs/wikis/Ingest-Runbook)
 * [Ingest Kubernetes deployment instructions](https://github.com/HumanCellAtlas/ingest-kube-deployment/blob/master/README.md)
 * [Backup](https://github.com/HumanCellAtlas/ingest-kube-deployment/blob/master/infra/helm-charts/mongo/charts/ingestbackup/README.md)
+* [[Upload Service]] - ingest team specific information on setting the up the upload service.
 
 ### Bundles
 * [[Track Duplicate Bundles]]
