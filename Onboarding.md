@@ -17,6 +17,7 @@
 * [Zenhub](https://app.zenhub.com/workspaces/dcp-5ac7bcf9465cb172b77760d9/)
 * Google Apps (Google Drive [Shared HCA folder](https://drive.google.com/drive/folders/0B-_4IWxXwazQaEh1SnhOOHV4S0k) & Calendar) - use EBI Single sign-on
 * [Snyc](https://app.snyk.io/org/humancellatlas/)
+* [Ingest group e-mail](https://listserver.ebi.ac.uk/mailman/listinfo/hca-ingest-dev)
 
 # Licenses
 ## JetBrains Licenses
