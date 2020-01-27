@@ -18,7 +18,7 @@ Setting up local environment requires exactly the following versions of the foll
 #### Setting Up the `dev` Environment
 
 1. Clone or add remote reference to the
-[Upload Service repository](git@github.com:ebi-ait/upload-service.git).
+[Upload Service repository](http://github.com/ebi-ait/upload-service.git).
 2. Install required Python modules.
 
   ```
