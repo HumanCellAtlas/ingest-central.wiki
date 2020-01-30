@@ -14,3 +14,5 @@ Note that getting the spreadsheet via the mechanism below will only work for the
 6) In the upload spreadsheet page, click the `Browse` button and select the updated spreadsheet file to upload.
 7) Select `Update` as upload type.
 8) Click `Upload` button to start the update process.
+
+Note that only entities that have changed from the previous submission will form a part of the update submission
