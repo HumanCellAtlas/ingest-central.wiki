@@ -1,5 +1,5 @@
 # Ingest Developer Getting Started
-
+![Ingest Overview Diagram](https://github.com/HumanCellAtlas/ingest-central/blob/master/ingest-overview.png?raw=true)
 ## Access
 
 * [Git-Hub Organisation](https://github.com/HumanCellAtlas) (set up 2-factor auth; install secret on machine)
