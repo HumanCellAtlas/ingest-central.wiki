@@ -42,5 +42,5 @@ Setting up local environment requires exactly the following versions of the foll
 6. Finally, initialise local Terraform installation:
 
   ```
-  make init.
+  make init
   ```
