@@ -36,7 +36,7 @@ Setting up local environment requires exactly the following versions of the foll
 5. Retrieve previously defined Terraform variables:
 
   ```
-  make retrieve-vars.
+  make retrieve-vars
   ```
 
 6. Finally, initialise local Terraform installation:
