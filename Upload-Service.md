@@ -29,10 +29,10 @@ Setting up local environment requires exactly the following versions of the foll
 3. Apply environment config:
 
   ```
-  source config/environment.
+  source config/environment <dev|staging|prod>
   ```
 
-4. Go to `terraform/envs/dev`.
+4. Go to `terraform/envs/<dev|staging|prod>`. 
 5. Retrieve previously defined Terraform variables:
 
   ```
