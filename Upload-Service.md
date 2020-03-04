@@ -15,7 +15,7 @@ Setting up local environment requires exactly the following versions of the foll
   For switching Python environments, use tools like `pyenv`, `virtualenv`, etc. or combinations of such.
 
 
-#### Setting Up the `dev` Environment
+#### Setting Up the environment
 
 1. Clone or add remote reference to the
 [Upload Service repository](http://github.com/ebi-ait/upload-service.git).
@@ -44,3 +44,14 @@ Setting up local environment requires exactly the following versions of the foll
   ```
   make init
   ```
+
+#### Making changes to terraform config
+1. After making changes to terraform config, go to `terraform` dir
+```
+make apply
+```
+2. Test the changes
+3. Go to terraform/envs/<dev|staging|prod>
+```
+make upload-vars
+```
