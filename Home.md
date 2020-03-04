@@ -30,4 +30,5 @@ These are user-level instructions. At some point they will be migrated into a re
 * [[Making a new submission via a spreadsheet]]
 * [[Updating metadata through spreadsheets]]
 * [[How To Upload A New Submission For An Existing Project]]
+* [Ingestion to archives instructions](https://docs.google.com/document/d/1S4fyCSqB3nLrCUssNMwSp6ff8tmeipMi_slnXW2Lrq4)
 * [[Data Contributors Spreadsheet Quick Guide]]
