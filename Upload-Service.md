@@ -51,7 +51,7 @@ Setting up local environment requires exactly the following versions of the foll
 make apply
 ```
 2. Test the changes
-3. Go to terraform/envs/<dev|staging|prod>
+3. Go to `terraform/envs/<dev|staging|prod>`
 ```
 make upload-vars
 ```
