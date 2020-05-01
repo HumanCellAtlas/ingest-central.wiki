@@ -21,17 +21,18 @@ production
 
 ## Releasing to dev and integration
 1. Create feature branch based from master
-2. Create a PR. Indicate the ZenHub ticket.
-3. Merge to master
-   * Requires tests passing (unit, ingest integration tests)
+1. Create a PR. Indicate the ZenHub ticket.
+1. Before merging to master your branch must have:
+   * Tests that are green (unit, ingest integration tests)
      * Deploy image of feature branch in dev to run ingest integration tests
-   * Requires a reviewer's approval.
-   * Code coverage should not go down (TBD)
-4. After merge. Tag that commit. You could use the `git release` tool [here](https://github.com/rdgoite/hca-developer-tools/blob/master/gitconfig) (need to add to your .gitconfig). Quay.IO will automatically build images for tagged commits.
-5. Redeploy image to dev and integration. See ingest-kube-deployments repo for instructions on [How to Deploy](https://github.com/HumanCellAtlas/ingest-kube-deployment#deploy-and-upgrade-ingest-applications)
-6. Make sure all tests are passing (unit, ingest integration tests, DCP wide integration tests).
-7. If tests are failing because of the changes, redeploy back the previous image in integration and fix the tests in dev. 
-8. (TBD) Update integration changelog. This will help the release engineer to know which components and what changes are needed to be release in staging. If we have some extra instructions for deployment, we could note it in the changelog. (not really sure where to put this)
+   * A reviewer's approval.
+   * In the future, code coverage that doesn't go down (implementation of this policy tbd).
+1. After merge, if the tests do go red then:
+   * The committer should notify the team and fix ASAP, asking for help if required or
+   * Rollback the change and fix in the branch.
+1. If the tests are green, then after merge tag the commit. You could use the `git release` tool [here](https://github.com/rdgoite/hca-developer-tools/blob/master/gitconfig) (need to add to your .gitconfig). Quay.IO will automatically build images for tagged commits.
+1. Redeploy image to dev and integration. See ingest-kube-deployments repo for instructions on [How to Deploy](https://github.com/HumanCellAtlas/ingest-kube-deployment#deploy-and-upgrade-ingest-applications)
+1. (TBD) Update integration changelog. This will help the release engineer to know which components and what changes are needed to be release in staging. If we have some extra instructions for deployment, we could note it in the changelog. (not really sure where to put this)
 
 
 ## Releasing to staging and production
