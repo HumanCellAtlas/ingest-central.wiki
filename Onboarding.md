@@ -4,12 +4,7 @@
 
 * [Git-Hub Organisation](https://github.com/HumanCellAtlas) (set up 2-factor auth; install secret on machine)
 * [Slack: HCA](https://humancellatlas.slack.com/)
-    * #ingest-devs-hinxton
-    * #dcp
-    * #dcp-ops
-    * #dcp-security
-    * #ebi-content-internal
-    * #ebi-dev-team
+    * #dcp-2
 * [Slack: AIT](https://embl-ebi-ait.slack.com)
 * [All Spark (Our instance of GitLab)](https://allspark.dev.data.humancellatlas.org/HumanCellAtlas)
 * [Quay.io](https://quay.io/organization/humancellatlas)
