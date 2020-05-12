@@ -2,7 +2,9 @@
 ![Ingest Overview Diagram](https://github.com/HumanCellAtlas/ingest-central/blob/master/ingest-overview.png?raw=true)
 ## Access
 
-* [Git-Hub Organisation](https://github.com/HumanCellAtlas) (set up 2-factor auth; install secret on machine)
+* [ebi-ait Github organisation](https://github.com/ebi-ait) (set up 2-factor auth; install secret on machine)
+    * Add developer to [hca-dev team](https://github.com/orgs/ebi-ait/teams/hca-dev)
+* [HumanCellAtlas Github organisation](https://github.com/HumanCellAtlas) (set up 2-factor auth; install secret on machine)
 * [Slack: HCA](https://humancellatlas.slack.com/)
     * #dcp-2
 * [Slack: AIT](https://embl-ebi-ait.slack.com)
