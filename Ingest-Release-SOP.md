@@ -28,15 +28,12 @@ production
 5. Redeploy image to dev. See ingest-kube-deployments repo for instructions on [How to Deploy](https://github.com/HumanCellAtlas/ingest-kube-deployment#deploy-and-upgrade-ingest-applications)
 6. Make sure all tests are passing (unit, ingest integration/e2e tests).
 7. Merges that result in failed End-To-End tests should be fixed in `30 minutes`. Developers should collaborate to fix the issue if possible or make the decision to roll back.
-8. If tests are failing because of the changes, try fix within an hour. redeploy back the previous image and fix the tests in dev. 
-
-If we have some extra instructions for deployment, we could note it in the changelog. (not really sure where to put this)
 
 ## Releasing to staging and prod
 1. Give a heads up during stand up meeting.
-2. Update changelog.
+2. Update changelog. If we have some extra instructions for deployment, we could note it in the changelog (not really sure where to put this).
 3. For production release, add version tag dYYYY-MM-DD.<release-count> (e.g. d2020-03-08.1). If there were 2 releases for that day, the second tag will be d2020-03-08.2
-3. Send message to AIT channel #hca when
+4. Send message to AIT channel #hca when
 - release is starting
 - release is completed + release notes
 
