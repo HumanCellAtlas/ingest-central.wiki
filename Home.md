@@ -13,6 +13,7 @@ This wiki compiles guidelines and standard operating procedures (SOPs) for maint
 * [Ingest release SOP](https://github.com/HumanCellAtlas/ingest-central/wiki/SOP)
 * [[Sprint planning and tracking]]
 * [[Track Duplicate Bundles]]
+* [[Update OLS]]
 
 ## Tools
 * [A script to collect bundles for a particular submission](https://github.com/HumanCellAtlas/ingest-central/blob/master/scripts/submission-index/src/app.py)
