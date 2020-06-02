@@ -48,6 +48,7 @@ Setting up local environment requires exactly the following versions of the foll
 #### Making changes to terraform config
 1. After making changes to terraform config, go to `terraform` dir
 ```
+cd  <base-dir>/upload-service/terraform
 make apply
 ```
 2. Test the changes
