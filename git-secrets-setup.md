@@ -64,7 +64,7 @@ For current repo:
 `git secrets --list`
  
 For all repo:
-`git secrets --global --list`
+`git secrets --list --global`
 
 ```
 secrets.providers git secrets --aws-provider
