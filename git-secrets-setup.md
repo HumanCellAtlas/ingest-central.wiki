@@ -92,7 +92,7 @@ git config --global init.templateDir ~/.git-templates/git-secrets
 
 ## 5. Install hooks
 
-To install hooks for specific repos that existed before global configuration was set up.
+To install hooks for specific repos that existed before global configuration was set up:
 ```
 cd /path/to/my/repo
 git secrets --install
