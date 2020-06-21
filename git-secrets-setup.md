@@ -50,7 +50,7 @@ git secrets --add --literal '<literal>' --global
 
 ```
 
-We use GCP accounts for DCP Authentication so the following secret patterns should be added:
+If you use other cloud providers you should also add secret patterns specific for them. For example, the HCA teams uses GCP accounts for DCP authentication so you need to add the following:
 ```
 git secrets --add --literal 'private_key' --global
 git secrets --add --literal 'client_id' --global
@@ -59,6 +59,7 @@ git secrets --add --literal 'private_key_id' --global
 
 ```
 
+**If you're in AIT and use another cloud infrastructure please add the details here.**
  
 ## 3. Verify that whitelisted or prohibited items are configured:
 
