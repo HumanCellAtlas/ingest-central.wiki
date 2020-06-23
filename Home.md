@@ -10,6 +10,7 @@ This wiki compiles guidelines and standard operating procedures (SOPs) for maint
 ## Processes
 * [[Ingest dev team roles]]
 * [Onboarding](https://github.com/HumanCellAtlas/ingest-central/wiki/Onboarding)
+* [[Offboarding]]
 * [Ingest release SOP](https://github.com/HumanCellAtlas/ingest-central/wiki/SOP)
 * [[Sprint planning and tracking]]
 * [[Track Duplicate Bundles]]
